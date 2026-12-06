@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.2.1 — pre-release (2026-12-06)
+
+### New
+- **Rotate the background image.** Select the background and set *Rotation* in degrees, or turn it in 90° steps with the ↺ / ↻ buttons. The image turns about its own centre; *Reset position* sets it back to 0°. AI assistants can set it too.
+
+### Fixed — printing
+- One click on Print can never send two jobs, and Silverstock prints exactly the preview you checked.
+- A printer setup the driver rejects now stops printing with a message instead of printing with wrong settings.
+- A print job interrupted while it was being sent stays visible in the job list. Retrying it asks for the number of discs and reuses exactly the same image.
+- Silverstock refuses to print an empty disc, or a disc whose hole lies outside the printable coating.
+- In a small window, the print dialog keeps keyboard focus, and an invalid number of copies is ignored.
+
+### Fixed — saving and recovery
+- Edits you make while a save is still running are no longer lost; recovery keeps them.
+- Changing a label while an update is downloading keeps your recovered work, and the update waits to install.
+- Edits by an AI assistant are checked as a whole before they apply; centring on both axes is one undo step.
+
+### Upgrading
+- From 0.1.1 or later: Silverstock offers this update itself (or Settings › Updates › Check now).
+- From 0.1.0: download and run this installer once over your installation; 0.1.0 cannot update itself.
+
+### Known issues
+- Projects with a rotated background open unrotated in Silverstock 0.2.0 and older.
+- Tested on Windows 10 only.
+- The installer is not code-signed, so Windows SmartScreen may warn. Choose **More info → Run anyway** if the SHA-256 checksum matches.
+
 ## 0.2.0 — pre-release (2026-12-06)
 
 First disc prints on a Canon PIXMA TS705 worked with a disc setup saved in the driver; a disc printed from the new automatic setup is still to be confirmed.
