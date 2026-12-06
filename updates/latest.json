@@ -1,0 +1,11 @@
+{
+  "version": "0.1.1",
+  "notes": "**Pre-release — still not tested on real disc printing hardware.**\n\n### New\n- **In-app updates.** Silverstock now checks for new versions at start-up (at most twice a day; you can turn this off in Settings › Updates) and shows a banner with *What's new*, *Update and restart* and *Skip this version*. Updates are verified against Silverstock's signing key and install only when you click. Your settings, presets, printer setup and recovered work are kept.\n\n### Fixed\n- A project saved right before closing Silverstock could be missing from Open Recent.\n\n### Upgrading from 0.1.0\n0.1.0 cannot update itself. Download and run this installer once over your existing installation — your settings and projects are kept. From 0.1.1 on, Silverstock offers new versions itself.\n\n### Known issues\n- Not yet verified on a Canon PIXMA TS700. Default stock and printer limits may need adjusting.\n- Tested on Windows 10 only.\n- The installer is not code-signed, so Windows SmartScreen may warn. Choose **More info → Run anyway** if the SHA-256 checksum matches.",
+  "pub_date": "2026-12-06T14:56:53Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUU0JnRXFZdW5zK213WUFCbjFtVnNlK1RTZWpwUTJrS0xxNGZpL1k4U0oxWkk5UVpNUWV3bjdjM0xGOFFEK01LQ0czNGg3Zk0rNGpWR2hhakF2SG93V3c1WVlnY1g2elFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY5MDEzCWZpbGU6U2lsdmVyc3RvY2tfMC4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xCjM5L3pqOXFNaVRxTmh0L1NjMU12ZXBvdWw4UG1FdUdSaVNIYU5pY1pKanZBbkFickQxVDg1TjYwMEVub1o2ZUtnTlZ2cC93TFRPbkdJREdkdmxabUJRPT0K",
+      "url": "https://github.com/maxw-code/silverstock/releases/download/v0.1.1/Silverstock_0.1.1_x64-setup.exe"
+    }
+  }
+}
