@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.1.1 — pre-release (2026-12-06)
+
+Still not verified on a Canon PIXMA TS700 printer.
+
+### New
+- In-app updates: Silverstock checks for new versions at start-up (at most twice a day, can be turned off in Settings › Updates) and offers them in a banner. Updates are verified against Silverstock's signing key and install only when you click; settings, presets, printer setup and recovered work are kept.
+
+### Fixed
+- A project saved right before closing Silverstock could be missing from Open Recent.
+
+### Upgrading from 0.1.0
+0.1.0 cannot update itself: run the 0.1.1 installer once over it. Later versions are offered in the app.
+
 ## 0.1.0 — pre-release (2026-12-06)
 
 First test build. Not yet verified on a Canon PIXMA TS700 printer.
