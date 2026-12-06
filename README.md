@@ -2,22 +2,34 @@
 
 Silverstock is a Windows editor for designing labels and printing them directly onto inkjet-printable CD, DVD and Blu-ray discs.
 
-> **Pre-release.** There is no downloadable build yet. Tested installers will appear under [Releases](../../releases) once the first version has been verified on real hardware.
+**[Download for Windows — 0.1.0 pre-release](https://github.com/maxw-code/silverstock/releases/download/v0.1.0/Silverstock_0.1.0_x64-setup.exe)** · [release notes and checksum](https://github.com/maxw-code/silverstock/releases/tag/v0.1.0)
 
-## Planned first release
+> **Pre-release.** 0.1.0 is a first test build and has not yet been verified on real disc printing hardware. Check the preview carefully before printing onto discs.
 
-- Windows 10 and 11
-- Canon PIXMA TS700 series, printing directly onto 120 mm inkjet-printable discs (standard and hub-printable)
-- Reopen a previous label, make a copy, change the date and print again
+## What it does
+
+- Design 120 mm disc labels: background, images (PNG, JPEG, SVG), straight and curved text with per-character formatting, rings, rectangles and lines.
+- Repeat jobs: reopen a previous label, make a copy, change the date and print again — the original stays unchanged.
+- Exact print preview, clipped to the printable area of your disc and printer.
+- Standard and hub-printable discs, with your own stock sizes.
+
+## Requirements
+
+- Windows 10 or 11, 64-bit. The installer downloads the Microsoft Edge WebView2 Runtime if it is missing.
+- First target printer: Canon PIXMA TS700 series, printing directly onto inkjet-printable discs.
+
+The installer is not code-signed, so Windows SmartScreen may show a warning. Compare the file with the SHA-256 checksum on the release page before running it.
 
 ## Tested combinations
 
-None yet. Each release will list the Windows version, printer, Canon driver version and disc stock it was tested with.
+| Silverstock | Windows | Printer | Canon driver | Disc stock |
+|---|---|---|---|---|
+| 0.1.0 | Windows 10 22H2 | not yet tested on hardware | — | — |
 
 ## Printer driver
 
-Install Canon's own Windows driver for your PIXMA printer from Canon's support site. Silverstock uses that driver; you select the printable-disc media and the disc tray once in its settings, and Silverstock reuses that setup for every disc.
+Install Canon's own Windows driver for your PIXMA printer from Canon's support site. Silverstock uses that driver: select the printable-disc media and the disc tray once in Silverstock's driver settings, and it reuses that setup for every disc.
 
 ## Release notes
 
-Release notes will be published with each release on the [Releases](../../releases) page.
+See the [Releases](https://github.com/maxw-code/silverstock/releases) page and [CHANGELOG.md](CHANGELOG.md).
