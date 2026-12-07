@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.2.2 — pre-release (2026-12-07)
+
+### Printing
+
+- Reprints show the artwork stored with the original job before you confirm the quantity.
+- Preflight checks the driver's disc media, tray and page, and prevents placement outside the printable page.
+- Calibration follows the verified driver setup. Settings lets you apply an older calibration to a tray you measured.
+- The File menu includes **Print jobs…**, and pending jobs are offered after crash recovery.
+
+### Saving and editing
+
+- Crash recovery is protected across windows. Older recovery files without a source stamp open as independent copies.
+- Settings updates from separate windows are merged. Saving breaks typing undo coalescing, and assistant edits keep their own undo step when they interrupt a drag.
+- Missing-font checks include SVG font shorthand. Light artwork text remains readable while editing.
+- Improved keyboard navigation in the catalogue and menus. Crop controls include picture offsets, and the catalogue shows recent designs in shorter windows.
+
+### Upgrading
+
+- From 0.1.1 or later, use **Settings → Updates → Check now**. From 0.1.0, run the Windows installer once.
+- Windows tests used the simulator and a read-only printer-driver check. Physical disc checks on the Canon TS700 are pending for this build.
+
 ## 0.2.1 — pre-release (2026-12-06)
 
 ### New
