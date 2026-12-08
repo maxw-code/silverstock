@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.1 — pre-release (2026-12-09)
+
+### Fixed
+
+- The **Effects** section of a text layer and the **Adjust colours** sections for images stay open or closed as you leave them, instead of opening and closing when effects are turned on or off or undone.
+- The Glow settings are laid out like Drop shadow, so the glow size is readable in a narrow window.
+
 ## 0.4.0 — pre-release (2026-12-08)
 
 ### New

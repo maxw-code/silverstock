@@ -2,7 +2,7 @@
 
 Silverstock is a Windows editor for designing labels and printing them directly onto inkjet-printable CD, DVD and Blu-ray discs.
 
-**[Download for Windows — 0.4.0 pre-release](https://github.com/maxw-code/silverstock/releases/download/v0.4.0/Silverstock_0.4.0_x64-setup.exe)** · [release notes and checksum](https://github.com/maxw-code/silverstock/releases/tag/v0.4.0)
+**[Download for Windows — 0.4.1 pre-release](https://github.com/maxw-code/silverstock/releases/download/v0.4.1/Silverstock_0.4.1_x64-setup.exe)** · [release notes and checksum](https://github.com/maxw-code/silverstock/releases/tag/v0.4.1)
 
 > **Pre-release.** First discs have printed correctly on a Canon PIXMA TS705, but Silverstock is still a test build. Check the preview carefully before printing onto discs.
 >
@@ -34,6 +34,7 @@ The installer is not code-signed, so Windows SmartScreen may show a warning. Com
 
 | Silverstock | Windows | Printer | Canon driver | Disc stock |
 |---|---|---|---|---|
+| 0.4.1 | Windows 10 22H2 | Simulator and Microsoft Print to PDF | — | Physical disc checks pending |
 | 0.4.0 | Windows 10 22H2 | Simulator and Microsoft Print to PDF | — | Physical disc checks pending |
 | 0.3.0 | Windows 10 22H2 | Simulator | — | Physical disc and insert checks pending |
 | 0.2.2 | Windows 10 22H2 | Simulator and read-only Windows driver checks | — | Physical disc checks pending |
