@@ -1,5 +1,32 @@
 # Changelog
 
+## 0.4.0 — pre-release (2026-12-08)
+
+### New
+
+- **Curves.** A pen tool (*Shape › Draw curve…*) plus arc, wave and one-bend presets, with points and handles to drag on the disc; solid, dashed or dotted lines, gradient colour and fills for closed shapes.
+- **Text effects:** outline, drop shadow, glow and gradient fill, for straight and curved text.
+- **Image adjustments:** brightness, contrast, saturation, black and white or sepia, and rectangle, rounded or circle frames. The original image stays unchanged.
+- **QR codes**, with a warning when the squares get too small to scan.
+- **Export as PNG or PDF** (Ctrl+E); the PDF is real size, with optional crop marks.
+- **Eight more templates**, clipart and background patterns.
+- **Ink density** per printer (50–100 %) for dark, full-coverage designs; only the print gets lighter.
+- **Printer profiles** with ready-made limits for more Canon and Epson disc printers.
+- **Drag and drop in the Layers panel** to reorder layers and move them into or out of groups.
+- The AI assistant can add curves, QR codes and text effects, and export the label.
+
+### Fixed
+
+- Showing or unlocking a group affects every layer in it, and so does unlocking several selected layers.
+- Layer names no longer look like a text box on hover.
+- No browser right-click menu, and F5 or Ctrl+R no longer reload the window and lose the open design.
+
+### Upgrading
+
+- From 0.1.1 or later, use **Settings → Updates → Check now**. From 0.1.0, run the Windows installer once.
+- Projects using curves, QR codes, image adjustments, frames or text effects use project format 3, which 0.3.0 and older cannot open. Other designs still open in older versions.
+- Windows tests used the print simulator and Microsoft Print to PDF. Physical disc checks, phone scans of printed QR codes and the printer profiles other than the Canon TS700 are untested.
+
 ## 0.3.0 — pre-release (2026-12-08)
 
 ### New
