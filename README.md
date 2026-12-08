@@ -2,7 +2,7 @@
 
 Silverstock is a Windows editor for designing labels and printing them directly onto inkjet-printable CD, DVD and Blu-ray discs.
 
-**[Download for Windows — 0.2.2 pre-release](https://github.com/maxw-code/silverstock/releases/download/v0.2.2/Silverstock_0.2.2_x64-setup.exe)** · [release notes and checksum](https://github.com/maxw-code/silverstock/releases/tag/v0.2.2)
+**[Download for Windows — 0.3.0 pre-release](https://github.com/maxw-code/silverstock/releases/download/v0.3.0/Silverstock_0.3.0_x64-setup.exe)** · [release notes and checksum](https://github.com/maxw-code/silverstock/releases/tag/v0.3.0)
 
 > **Pre-release.** First discs have printed correctly on a Canon PIXMA TS705, but Silverstock is still a test build. Check the preview carefully before printing onto discs.
 >
@@ -15,6 +15,9 @@ Silverstock is a Windows editor for designing labels and printing them directly 
 - Repeat jobs: reopen a previous label, make a copy, change the date and print again — the original stays unchanged.
 - Exact print preview, clipped to the printable area of your disc and printer.
 - Standard and hub-printable discs, with your own stock sizes.
+- Track lists from an audio folder or playlist, as a table, columns, a ring or a single line.
+- Fields and disc series: each disc of a set gets its own title, date or disc number; batches print the series one disc at a time.
+- Front inserts and back inlays for jewel cases, printed on A4 with cutting marks.
 
 ## Requirements
 
@@ -27,6 +30,7 @@ The installer is not code-signed, so Windows SmartScreen may show a warning. Com
 
 | Silverstock | Windows | Printer | Canon driver | Disc stock |
 |---|---|---|---|---|
+| 0.3.0 | Windows 10 22H2 | Simulator | — | Physical disc and insert checks pending |
 | 0.2.2 | Windows 10 22H2 | Simulator and read-only Windows driver checks | — | Physical disc checks pending |
 | 0.2.1 | Windows 10 22H2 | not yet tested on hardware | — | — |
 | 0.2.0 | Windows 10 Pro 22H2 | Canon PIXMA TS705 | 3.35.2.30 | calibration disc printed with a saved disc setup; the automatic disc setup is not yet confirmed on a disc |

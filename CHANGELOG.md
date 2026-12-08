@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.3.0 — pre-release (2026-12-08)
+
+### New
+
+- **Track lists** from an audio folder, a playlist or typed in: a table, columns, a ring along the rim or a single line, with fit-to-space text.
+- **Fields and disc series.** Fields such as *Event* or *Date*, plus *Disc number* and *Number of discs*, give each disc of a series its own text. Batches print the series set by set or disc by disc, one confirmed disc at a time.
+- **Paper inserts.** A front insert and a back inlay next to the disc, printed on A4 with cutting marks.
+- **Several layers at once.** Select, align, group into folders, duplicate and delete layers together; copy and paste them between projects and onto inserts.
+
+### Changed
+
+- New workspace layout: a context bar, a **Project** menu for disc setup, fields and inserts, zoom controls on the canvas, and one shared side panel in narrow windows.
+- The print preview keeps Print, Done and the number of copies visible at the bottom; batch details open on demand.
+- Message boxes match the Silverstock design.
+
+### Fixed
+
+- Paper preflight checks artwork and cutting marks against printer margins and refuses sheets with cutting marks only.
+- Group order, Delete focus, part-tab arrow keys and alignment of cropped images behave as expected.
+
+### Upgrading
+
+- From 0.1.1 or later, use **Settings → Updates → Check now**. From 0.1.0, run the Windows installer once.
+- Projects using inserts, fields, series, track lists or groups use a new project format that 0.2.2 and older cannot open. Plain disc designs still open in older versions.
+- Windows tests used the print simulator. Physical checks of inserts and batches on the Canon TS700 are pending.
+
 ## 0.2.2 — pre-release (2026-12-07)
 
 ### Printing
