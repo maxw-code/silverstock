@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.2 — pre-release (2026-12-09)
+
+### New
+
+- **Orbital After Hours** is a green-and-gold record-label template for hub-printable discs. It includes a front cover and a back inlay with an editable track list and lettering on both spines.
+- The two case inserts share an A4 sheet with bleed, cut marks and fold marks.
+
 ## 0.4.1 — pre-release (2026-12-08)
 
 ### Fixed
